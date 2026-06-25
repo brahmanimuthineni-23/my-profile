@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 8%;
+}
+
+.content{
+    max-width:600px;
+}
+
+.content h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.content h1{
+    font-size:60px;
+}
+
+.content span{
+    color:#38bdf8;
+}
+
+.content p{
+    margin:20px 0;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.profile img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+}
+
+section{
+    padding:80px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.about-card,
+.edu-card{
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-10px);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0f172a;
+}
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+    padding-top:50px;
+}
+
+.content h1{
+    font-size:40px;
+}
+
+.profile img{
+    width:250px;
+    height:250px;
+    margin-bottom:30px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Portfolio</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="content">
+
+<h3>Hello, I'm</h3>
+
+<h1>Your <span>M.Brahmani</span></h1>
+
+<h2>Final Year CSE Student</h2>
+
+<p>
+Passionate Computer Science Engineering student interested in
+Software Development, Machine Learning, Artificial Intelligence,
+Web Development and Problem Solving.
+</p>
+
+<a href="#" class="btn">Download Resume</a>
+
+</div>
+
+<div class="profile">
+<img src="profile.jpg" alt="Profile">
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about-card">
+
+<p>
+I am a Final Year Computer Science Engineering student with
+strong knowledge in Python, Java, Data Structures, Machine Learning,
+Web Development and Database Management Systems. I enjoy building
+real-world projects and learning new technologies.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">C Programming</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">SQL</div>
+<div class="skill">Machine Learning</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Credit Card Fraud Detection</h3>
+<br>
+<p>
+Developed a machine learning model to identify fraudulent transactions.
+</p>
+</div>
+
+<div class="project">
+<h3>Smart Delivery Route Optimization</h3>
+<br>
+<p>
+Optimized delivery routes using graph algorithms and shortest path techniques.
+</p>
+</div>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<br>
+<p>
+Designed a responsive personal portfolio using HTML, CSS and JavaScript.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="edu-card">
+
+<h3>B.Tech - Computer Science Engineering</h3>
+
+<p>SR UNIVERSITY</p>
+
+<p>2024 - 2028</p>
+
+<p>CGPA : 9.2+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<p>Email : brahmanimuthineni@gmail.com</p>
+
+<p>Phone : +91 8309409736</p>
+
+<p>GitHub : https://github.com/brahmanimuthineni-23</p>
+
+<p>LinkedIn : linkedin.com/in/yourprofile</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 M.Brahmani | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
